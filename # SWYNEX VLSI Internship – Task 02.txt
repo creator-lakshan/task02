@@ -1,0 +1,50 @@
+# SWYNEX VLSI Internship – Task 02
+
+## Project Title
+Digital Controller using Verilog HDL
+
+## Objective
+To implement and simulate a digital controller using Verilog HDL.
+
+## Logic Expression
+Y = (~Reset) & Enable & Input_A & Input_B
+
+## Tools Used
+- AMD Xilinx Vivado
+- Verilog HDL
+
+## Design Description
+The digital controller produces an output HIGH only when Reset is LOW and Enable, Input A, and Input B are HIGH.
+
+## Simulation
+A Verilog testbench was created to verify all 16 possible input combinations. Each combination was tested for 10 ns.
+
+## Expected Result
+Output Y = 1 only when:
+- Reset = 0
+- Enable = 1
+- Input A = 1
+- Input B = 1
+
+For all other combinations, Output Y = 0.
+
+## Result
+The behavioral simulation produced the expected output for all 16 combinations.
+
+## Files
+- digital_controller.v
+- tb_digital_controller.v
+- simulation_waveform.png
+
+
+## Validation Test Cases
+
+| Test | Reset | Enable | A | B | Expected | Observed |
+|------|-------|--------|---|---|----------|----------|
+| 1    | 0     | 1      | 1 | 1 | 1        | 1        |
+| 2    | 1     | 1      | 1 | 1 | 0        | 0        |
+| 3    | 0     | 0      | 1 | 1 | 0        | 0        |
+
+## Conclusion
+The Verilog design was successfully simulated in Vivado.
+All 16 input combinations produced the expected outputs.
